@@ -1,10 +1,10 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="lchristmann-dark-mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="lchristmann-light-mode.svg">
-  <img alt="Shows a animated handwriting of 'lchristmann'." src="lchristmann-light-mode.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="terminal-dark-mode.svg">
+  <source media="(prefers-color-scheme: light)" srcset="terminal-light-mode.svg">
+  <img alt="A terminal running whoami, answering: just a dev" src="terminal-light-mode.svg">
 </picture>
 
-<!-- animation created with https://www.calligrapher.ai/ + editing the svg's code -->
+<!-- terminal animation -->
 
 <!-- ## Hi there 👋 -->
 
