@@ -1,10 +1,10 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="lchristmann-dark-mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="lchristmann-light-mode.svg">
-  <img alt="Shows a animated handwriting of 'lchristmann'." src="lchristmann-light-mode.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="tree-dark-mode.svg">
+  <source media="(prefers-color-scheme: light)" srcset="tree-light-mode.svg">
+  <img alt="The family tree of Linux distributions, growing outwards from the centre" width="600" src="tree-light-mode.svg">
 </picture>
 
-<!-- animation created with https://www.calligrapher.ai/ + editing the svg's code -->
+<!-- tree data: https://github.com/FabioLolix/LinuxTimeline, drawing licensed under GFDL 1.3, see tree-LICENSE -->
 
 <!-- ## Hi there 👋 -->
 
