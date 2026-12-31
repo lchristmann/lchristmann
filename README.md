@@ -1,10 +1,7 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="tree-dark-mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="tree-light-mode.svg">
-  <img alt="The family tree of Linux distributions, growing outwards from the centre" width="600" src="tree-light-mode.svg">
-</picture>
+<p align="center">
+  <img src="https://clock.lchristmann.com/" width="320" alt="Binary watch showing the current time in Berlin">
+</p>
 
-<!-- tree data: https://github.com/FabioLolix/LinuxTimeline, drawing licensed under GFDL 1.3, see tree-LICENSE -->
 
 <!-- ## Hi there 👋 -->
 
