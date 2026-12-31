@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="https://clock.lchristmann.com/" width="320" alt="Binary watch showing the current time in Berlin">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://clock.lchristmann.com/clock.php?theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://clock.lchristmann.com/clock.php?theme=light">
+  <img alt="Binary clock showing the current time in Berlin" width="100%" src="https://clock.lchristmann.com/clock.php?theme=light">
+</picture>
 
 
 <!-- ## Hi there 👋 -->
